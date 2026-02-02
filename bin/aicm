@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Chạy aicm.py từ bất kỳ thư mục nào (cwd = project hiện tại).
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+exec python3 "$DIR/aicm.py" "$@"
